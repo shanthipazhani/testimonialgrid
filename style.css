@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wrapper
+{
+    max-width: 1440px;
+}
+
+body
+{
+    background-color: hsl(214, 17%, 92%);
+    font-family: "Barlow Semi Condensed", sans-serif;
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+}
+img{
+    max-width: 100%;
+    display: block;
+    border-radius: 50%;
+}
+.container
+{
+    max-width: 1440px;
+margin: 1rem;
+display: grid;
+grid-template-areas:
+"item1 item1 item2 item3"
+"item4 item5 item5 item3";
+grid-auto-columns: 1fr;
+gap:1.5rem;
+}
+.container .item
+{
+    padding: 2rem 2.65rem;
+    border-radius: .5rem;
+}
+
+.container .item:nth-child(1)
+{
+    grid-area: item1;
+    background-color: hsl(263, 55%, 52%);
+    position: relative;
+
+}
+.container .item:nth-child(1) .person 
+{
+   display: flex;
+   gap:15px;
+   align-items: center;
+   margin-bottom: 20px;
+   
+}
+.container .item:nth-child(1) .person img
+{
+   border: 2px solid hsl(214, 17%, 92%);
+   
+}
+.container .item:nth-child(1) .person .name .avatarrole1,.avatarname1
+{
+   color: hsl(260, 100%, 95%);
+   gap:5px;
+   font-weight: 500;
+}
+.container .item:nth-child(1)  h3
+{
+   color:hsl(260, 100%, 95%);
+   margin-bottom: 20px;
+   font-weight: 600;
+}
+.container .item:nth-child(1) p{
+    color: hsl(260, 100%, 95%);
+}
+.container .item:nth-child(1) .quote
+{
+    position: absolute;
+    top:0;
+    right: 100px;
+    width: 130px;
+    display: block;
+}
+.container .item:nth-child(2) 
+{
+    grid-area: item2;
+    background-color: hsl(224, 10%, 45%);
+}
+.container .item:nth-child(2) .person 
+{
+   display: flex;
+   gap:15px;
+   align-items: center;
+   margin-bottom: 20px;
+   
+}
+.container .item:nth-child(2) .name .avatarrole2,.avatarname2
+{
+   color: hsl(214, 17%, 92%);
+   gap:5px;
+   font-weight: 500;
+}
+.container .item:nth-child(2) h3
+{
+   color: hsl(0, 0%, 100%);
+   font-weight: 600;
+   margin-bottom: 20px;
+}
+.container .item:nth-child(2) p{
+    color: hsl(214, 17%, 92%);
+}
+.container .item:nth-child(3)
+{
+    grid-area: item3;
+    background-color: hsl(0, 0%, 100%);
+}
+.container .item:nth-child(3) .person 
+{
+   display: flex;
+   gap:15px;
+   align-items: center;
+   margin-bottom: 20px;
+   
+}
+.container .item:nth-child(3) .name .avatarrole3
+{
+   color:hsl(224, 10%, 45%);
+   gap:5px;
+   font-weight: 500;
+}
+.container .item:nth-child(3) .name .avatarname3
+{
+   color: hsl(217, 19%, 35%);
+   gap:5px;
+   font-weight: 500;
+}
+.container .item:nth-child(3) h3
+{
+   color:hsl(217, 19%, 35%);
+   font-weight: 600;
+   margin-bottom: 20px;
+}
+.container .item:nth-child(3) p
+{
+  color: hsl(224, 10%, 45%);
+  font-weight: 500;
+}
+.container .item:nth-child(4)
+{
+    grid-area: item4;
+    background-color: hsl(0, 0%, 100%);
+}
+.container .item:nth-child(4) .person 
+{
+   display: flex;
+   gap:15px;
+   align-items: center;
+   margin-bottom: 20px;
+   
+}
+.container .item:nth-child(4) .name .avatarrole4
+{
+   color:hsl(224, 10%, 45%);
+   gap:5px;
+   font-weight: 500;
+}
+.container .item:nth-child(4) .name .avatarname4
+{
+    color: hsl(217, 19%, 35%);
+    font-weight: 600;
+}
+.container .item:nth-child(4) h3
+{
+   color:hsl(217, 19%, 35%);
+   font-weight: 600;
+   margin-bottom: 20px;
+}
+.container .item:nth-child(4) p
+{
+  color: hsl(224, 10%, 45%);
+  font-weight: 500;
+  line-height: 1.5;
+}
+.container .item:nth-child(5)
+{
+    grid-area: item5;
+    background-color: hsl(219, 29%, 14%);
+}
+.container .item:nth-child(5) .person 
+{
+   display: flex;
+   gap:15px;
+   align-items: center;
+   margin-bottom: 20px;
+   
+}
+.container .item:nth-child(5) .person img{
+    border:3px solid hsl(263, 55%, 52%);
+}
+.container .item:nth-child(5) .name .avatarrole5
+{
+  color: hsl(260, 100%, 95%);
+   gap:5px;
+   font-weight: 500;
+}
+.container .item:nth-child(5) .name .avatarname5
+{
+    color: hsl(260, 100%, 95%);
+    font-weight: 600;
+}
+.container .item:nth-child(5) h3
+{
+   color:hsl(260, 100%, 95%);
+   font-weight: 600;
+   margin-bottom: 20px;
+}
+.container .item:nth-child(5) p
+{
+  color: hsl(260, 100%, 95%);
+  font-weight: 500;
+  line-height: 1.5;
+}
+@media (max-width:1024px)
+{
+    .container{
+        grid-template-areas: 
+        "item1 item1 item2 item2"
+        "item4 item4 item3 item3"
+        "item5 item5 item5 item5";
+    }
+    .container .item:nth-child(1) .quote
+{
+    right: 40px;
+}
+
+}
+@media (max-width:768px)
+{
+    .container{
+        grid-template-areas: 
+        "item1"
+        "item2"
+        "item4"
+        "item5"
+        "item3";
+    }
+}
+@media (max-width:425px)
+{
+        .container .item:nth-child(1) .quote
+{
+    display: none;
+}
+}
